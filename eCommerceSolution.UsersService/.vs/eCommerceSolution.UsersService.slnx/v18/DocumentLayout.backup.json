@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\DotNet\\Dot-Net-Microservices-with-Azure-and-AKS\\eCommerceSolution.UsersService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B8C9368-B70F-421D-A783-BE0902140B0D}|eCommerce.API\\eCommerce.API.csproj|c:\\users\\hp\\desktop\\dotnet\\dot-net-microservices-with-azure-and-aks\\ecommercesolution.usersservice\\ecommerce.api\\ecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B8C9368-B70F-421D-A783-BE0902140B0D}|eCommerce.API\\eCommerce.API.csproj|solutionrelative:ecommerce.api\\ecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D40EA1C-01BA-4DAF-8443-E091C65ED8BC}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|c:\\users\\hp\\desktop\\dotnet\\dot-net-microservices-with-azure-and-aks\\ecommercesolution.usersservice\\ecommerce.infrastructure\\ecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D40EA1C-01BA-4DAF-8443-E091C65ED8BC}|eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\ecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "eCommerce.API",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DotNet\\Dot-Net-Microservices-with-Azure-and-AKS\\eCommerceSolution.UsersService\\eCommerce.API\\eCommerce.API.csproj",
+              "RelativeDocumentMoniker": "eCommerce.API\\eCommerce.API.csproj",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DotNet\\Dot-Net-Microservices-with-Azure-and-AKS\\eCommerceSolution.UsersService\\eCommerce.API\\eCommerce.API.csproj",
+              "RelativeToolTip": "eCommerce.API\\eCommerce.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-23T13:39:56.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "eCommerce.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DotNet\\Dot-Net-Microservices-with-Azure-and-AKS\\eCommerceSolution.UsersService\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DotNet\\Dot-Net-Microservices-with-Azure-and-AKS\\eCommerceSolution.UsersService\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj",
+              "RelativeToolTip": "eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-23T13:39:48.095Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
